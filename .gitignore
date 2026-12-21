@@ -1,0 +1,16 @@
+/target/
+!/Pulse.exe
+*.pdb
+*.tmp
+*.bmp
+*.log
+*.json
+*.xml
+*.synapse4
+pulse-error.txt
+pulse-check.txt
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
